@@ -1,0 +1,116 @@
+:root {
+  --bg-color: #ffffff;
+  --card-bg: #eeeeee;
+  --text-main: #000000;
+  --avatar-red: #ea6472;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 3rem;
+  justify-items: center;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 30px;
+  padding: 2.5rem 1rem;
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.avatar-container {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 2.5rem;
+  background-color: var(--avatar-red);
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.user-info {
+  width: 100%;
+}
+
+.user-info p {
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem !important;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 5rem;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
